@@ -7,19 +7,20 @@ E5 Dynamic Skill Builder – reusable n8n node templates
 ```
 e5-skill-builder/
 │
-├── node-templates/
-│   ├── schedule-trigger/
-│   ├── postgres/
-│   ├── google-sheets/
-│   ├── if/
-│   ├── freshdesk/
-│   └── http-request/
+├── node-registry/
+│   ├── node-definitions/
+│   ├── credentials/
+│   └── examples/
 │
-├── registry/
-│   └── skills.json
+├── workflow-generator/
+│   ├── generation-rules/
+│   └── validation-rules/
+│
+├── skill-registry/
 │
 └── README.md
 ```
 
-- `node-templates/` holds reusable n8n node templates, one folder per node type.
-- `registry/skills.json` lists the available skills and the template folder each skill uses.
+- `node-registry/` stores node definitions, credentials, and examples.
+- `workflow-generator/` holds generation rules and validation rules.
+- `skill-registry/` lists the available skills.
