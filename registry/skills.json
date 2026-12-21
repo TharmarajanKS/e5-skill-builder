@@ -1,0 +1,34 @@
+{
+  "skills": [
+    {
+      "id": "schedule-trigger",
+      "name": "Schedule Trigger",
+      "templatePath": "node-templates/schedule-trigger"
+    },
+    {
+      "id": "postgres",
+      "name": "Postgres",
+      "templatePath": "node-templates/postgres"
+    },
+    {
+      "id": "google-sheets",
+      "name": "Google Sheets",
+      "templatePath": "node-templates/google-sheets"
+    },
+    {
+      "id": "if",
+      "name": "IF",
+      "templatePath": "node-templates/if"
+    },
+    {
+      "id": "freshdesk",
+      "name": "Freshdesk",
+      "templatePath": "node-templates/freshdesk"
+    },
+    {
+      "id": "http-request",
+      "name": "HTTP Request",
+      "templatePath": "node-templates/http-request"
+    }
+  ]
+}
